@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookmarkVault.API/BookmarkVault.API.csproj" />
+  <Project Path="BookmarkVault.Core/BookmarkVault.Core.csproj" />
+</Solution>
