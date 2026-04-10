@@ -3,26 +3,25 @@ export interface Bookmark {
   title: string;
   url: string;
   description?: string;
-  tags: string[];
+  tags: string;
   category: string;
-  favicon?: string;
   createdAt: string;
+  isFavorite: boolean;
 }
 
 export interface CreateBookmarkDto {
   title: string;
   url: string;
   description?: string;
-  tags: string[];
+  tags: string;
   category: string;
-  favicon?: string;
+  isFavorite: boolean;
 }
 
 export interface ViewBookmarkDto {
   title: string;
   url: string;
   description?: string;
-  tags: string[];
+  tags: string;
   category: string;
-  favicon?: string;
 }

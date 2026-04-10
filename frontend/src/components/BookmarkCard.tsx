@@ -11,7 +11,7 @@ function BookMarkCard({ bookmark }: BookmarkCardProps ) {
       <h3> { bookmark.title } </h3>
       <p>  { bookmark.url } </p>
       <p> { bookmark.description } </p>
-      <p> { bookmark.tags.join(", ") } </p>
+      <p> { bookmark.tags } </p>
       <p> { bookmark.category } </p>
     </div>
   )

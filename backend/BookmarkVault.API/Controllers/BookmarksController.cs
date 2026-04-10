@@ -45,7 +45,7 @@ public class BookmarksController : ControllerBase
             Title = dto.Title,
             Description = dto.Description,
             Tags = dto.Tags,
-            IsFavorite = dto.IsFavorite,
+            IsFavorite = dto.IsFavorite.Value,
             CreatedAt = DateTime.UtcNow
         };
         

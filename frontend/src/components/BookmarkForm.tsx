@@ -11,8 +11,9 @@ function BookmarkForm( {onAddBookmark}: BookmarkFormProps) {
         title: "",
         url: "",
         description: "",
-        tags: [],
-        category: ""
+        tags: "",
+        category: "",
+        isFavorite: false
     };
 
     const [newBookmark, setNewBookmark] = useState<CreateBookmarkDto>(emptyForm);
@@ -45,7 +46,7 @@ function BookmarkForm( {onAddBookmark}: BookmarkFormProps) {
         type="text" 
         placeholder="Tags (comma separated)" 
         value={newBookmark.tags}
-        onChange={(e) => { setNewBookmark({ ...newBookmark, tags: e.target.value.split(",") }) } }
+        onChange={(e) => { setNewBookmark({ ...newBookmark, tags: e.target.value }) } }
         />
       <input 
         type="text" 

@@ -6,7 +6,7 @@ public class CreateBookmarkDto
     public string Title { get; set; } = string.Empty;
     public string? Description { get; set; }
     public string? Tags { get; set; }
-    public bool IsFavorite { get; set; }
+    public bool? IsFavorite { get; set; }
 }
 
 public class UpdateBookmarkDto
