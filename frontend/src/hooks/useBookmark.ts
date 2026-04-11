@@ -8,7 +8,7 @@ interface UseBookmarkResult {
     addBookmark: (bookmark: CreateBookmarkDto) => void;
 }
 
-const API_URL = 'http://localhost:5006/api/bookmarks';
+const API_URL = `${import.meta.env.VITE_API_URL}/api/bookmarks`;
 
 function useBookmark(): UseBookmarkResult {
     const [bookmarks, setBookmarks] = useState<Bookmark[]>([]);
@@ -21,10 +21,7 @@ function useBookmark(): UseBookmarkResult {
             try {
                 const response = await fetch(API_URL);
                 const data = await response.json();
-                setBookmarks(data.map((b: Bookmark) => ({
-                    ...b,
-                    tags: b.tags ? (b.tags as unknown as string).split(',').map((t: string) => t.trim()) : []
-                })));
+                setBookmarks(data);
             } catch {
                 setError("Failed to load bookmarks");
             } finally {

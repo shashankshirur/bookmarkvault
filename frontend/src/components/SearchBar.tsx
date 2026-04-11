@@ -5,8 +5,8 @@ interface SearchBarProps {
 
 function SearchBar({ currentValue, onSearch }: SearchBarProps) {
     return (
-        <div>
-            <input 
+        <div >
+            <input className="w-full h-full border-0 outline-0 text-white placeholder:text-slate-400  bg-transparent" 
                 type="text" 
                 placeholder="Search for bookmarks..."
                 value={currentValue}

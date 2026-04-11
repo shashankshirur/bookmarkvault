@@ -8,12 +8,9 @@ interface BookmarkListProps {
 function BookmarkList( { bookmarks }: BookmarkListProps ) {
     return (
         <div>
-            <h2> This is the list </h2>
-            <div>
-                { bookmarks.map(bookmark => {
-                    return <BookMarkCard key={bookmark.id} bookmark={bookmark} />
-                })}
-            </div>
+            { bookmarks.map(bookmark => {
+                return <BookMarkCard key={bookmark.id} bookmark={bookmark} />
+            })}
         </div>
     )
 }
